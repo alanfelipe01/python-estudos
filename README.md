@@ -39,6 +39,11 @@ python-estudos/
 
 Cada pasta tem os exercícios numerados, por exemplo: `01_media_de_notas.py`.
 
+### 📖 Teoria e roteiro
+
+- [Fundamentos de lógica e Python — bloco 01](01-basico/TEORIA.md): conceitos, regras, exemplos, revisão e links para os exercícios.
+- [Planejamento de estudos](PLANEJAMENTO.md): sequência dos assuntos e lista de exercícios de cada bloco.
+
 ### Padrão de cada exercício
 
 Todo arquivo começa com o enunciado e o raciocínio em comentários, antes do código:

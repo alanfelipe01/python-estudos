@@ -16,6 +16,8 @@ Os itens do bloco 01 abaixo correspondem aos arquivos já presentes no repositó
 
 ## 01 — Básico (`01-basico/`)
 
+**Teoria:** [Fundamentos de lógica e Python](01-basico/TEORIA.md) — leia os conceitos e exemplos e use os links para praticar cada assunto.
+
 **Estudar:** variáveis, tipos, entrada e saída, conversão de tipos, operadores aritméticos, relacionais e lógicos, `if`, `elif` e `else`.
 
 **Objetivo:** receber dados, fazer cálculos e tomar decisões. Exercícios registrados no repositório:
