@@ -42,7 +42,9 @@ Os itens do bloco 01 abaixo correspondem aos arquivos já presentes no repositó
 
 ---
 
-## 02 — Laços (`02-lacos/`)
+## 02 — Laços (`02-Lacos/`)
+
+**Teoria** — [Laços de repetição em Python](02-Lacos/TEORIA.md)
 
 **Estudar:** `while`, `for`, `range`, contadores, acumuladores, laços aninhados, `break` e `continue`.
 

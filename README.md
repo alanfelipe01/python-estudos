@@ -31,7 +31,7 @@ Cada tópico segue o mesmo ciclo:
 python-estudos/
 ├── README.md
 ├── 01-basico/                  # variáveis, tipos, input/print, operadores, condicionais
-├── 02-lacos/                   # while, for, range
+├── 02-Lacos/                   # while, for, range
 ├── 03-estruturas-de-dados/     # listas, tuplas, dicionários, strings
 ├── 04-funcoes-e-erros/         # funções, tratamento de erros, arquivos
 └── 05-projetos/                # mini projetos
@@ -42,6 +42,7 @@ Cada pasta tem os exercícios numerados, por exemplo: `01_media_de_notas.py`.
 ### 📖 Teoria e roteiro
 
 - [Fundamentos de lógica e Python — bloco 01](01-basico/TEORIA.md): conceitos, regras, exemplos, revisão e links para os exercícios.
+- [Laços de repetição em Python — bloco 02](02-Lacos/TEORIA.md)
 - [Planejamento de estudos](PLANEJAMENTO.md): sequência dos assuntos e lista de exercícios de cada bloco.
 
 ### Padrão de cada exercício
